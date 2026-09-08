@@ -63,6 +63,7 @@ nav:
           - Lesson 18 — RIDER-LUNG-CT DICOM SEG Visual QC: lessons/lesson-18-rider-lung-ct-first-case-selection-dicom-download-seg-import-and-visual-quality-control.md
           - Lesson 19 — RIDER-LUNG-CT DICOM SEG Source Verification: lessons/lesson-19-rider-lung-ct-dicom-seg-source-verification-and-quality-control.md
           - Lesson 20 — RIDER-LUNG-CT First Experimental Segmentation: lessons/lesson-20-rider-lung-ct-first-experimental-lesion-segmentation.md
+          - Lesson 21 — RIDER-LUNG-CT Slice-Thickness Volume Experiment: lessons/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md
   - Research Notes: research-notes.md
   - About: about.md
   - Documentation:

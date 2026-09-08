@@ -482,3 +482,30 @@ This log records progress without treating study activity as proof of validated 
 **Next steps**
 
 - Segment the same lesion independently on the 2.5 mm STANDARD reconstruction while standardizing seed placement, preview refinement, multi-planar QC, naming, and geometry documentation.
+
+### 2026-09-07 — Native RIDER-LUNG-CT slice-thickness volume pilot
+
+**What I learned**
+
+- Extended the Grow from Seeds lesion-segmentation workflow across native 1.25, 2.5, and 5 mm STANDARD reconstructions of one public RIDER-LUNG-CT case.
+- Used Segment Statistics to record voxel counts and physical volumes, then calculated absolute and percentage volume changes relative to defined reference conditions.
+- Identified that the initial 2.5 mm dataset-provided SEG had different provenance from the investigator-generated 1.25 and 5 mm masks.
+- Preserved the provided SEG and created an independent 2.5 mm Grow from Seeds segmentation for the primary harmonized comparison.
+- Observed non-monotonic volumes of 88.6042, 102.2960, and 92.9324 cm³ across increasing thicknesses without assigning a proven causal mechanism.
+- Distinguished voxel count from physical volume and recognized that similar total volumes do not establish spatial mask equivalence.
+
+**Difficulties**
+
+- Harmonizing the segmentation method while acknowledging that seed placement could not be identical across different spatial resolutions.
+- Separating reconstruction-thickness effects from segmentation provenance, observer choices, boundary visibility, and algorithm behavior.
+- Interpreting a non-monotonic single-case result without forcing a directional or population-level conclusion.
+
+**Evidence or practice**
+
+- [Lesson 21 — RIDER-LUNG-CT: Native Slice-Thickness Volume Experiment](learning/3d-slicer/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md)
+- Local Segment Statistics TSV files verified voxel counts and volumes for all three harmonized conditions and the separately preserved dataset-provided 2.5 mm SEG.
+- Absolute changes were +13.6918 cm³ for 1.25→2.5 mm, +4.3282 cm³ for 1.25→5 mm, and −9.3636 cm³ for 2.5→5 mm; corresponding changes were approximately +15.45%, +4.88%, and −9.15%.
+
+**Next steps**
+
+- Verify mask geometry and alignment before calculating Dice, then compare overlap together with volume and visual QC; introduce ASD and HD95 only after the spatial-comparison workflow is established.

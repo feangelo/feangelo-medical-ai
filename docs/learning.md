@@ -38,6 +38,7 @@ The lesson files remain canonical in the repository's `learning/3d-slicer/` dire
 | [Lesson 18](lessons/lesson-18-rider-lung-ct-first-case-selection-dicom-download-seg-import-and-visual-quality-control.md) | RIDER-LUNG-CT first case selection, DICOM download, SEG import, and visual quality control |
 | [Lesson 19](lessons/lesson-19-rider-lung-ct-dicom-seg-source-verification-and-quality-control.md) | RIDER-LUNG-CT DICOM SEG source verification, metadata audit, and quality control |
 | [Lesson 20](lessons/lesson-20-rider-lung-ct-first-experimental-lesion-segmentation.md) | First experimental lesion segmentation on the 1.25 mm STANDARD RIDER-LUNG-CT reconstruction |
+| [Lesson 21](lessons/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md) | Native RIDER-LUNG-CT comparison across 1.25, 2.5, and 5 mm STANDARD reconstructions with harmonized segmentation and lesion-volume analysis |
 
 ## Documentation standard
 
