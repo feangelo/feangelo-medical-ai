@@ -34,12 +34,12 @@ hide:
 
   <div class="work-list">
     <article class="work-entry">
-      <div class="work-meta"><span>Repository engineering</span><span>In progress</span></div>
-      <h3><a href="work/#reproducible-case-standard">Reproducible case standard</a></h3>
-      <p>A documented structure for future synthetic, open-dataset, and public medical imaging cases, with provenance, privacy, quality control, and evidence requirements built in.</p>
+      <div class="work-meta"><span>Quantitative imaging</span><span>In progress</span></div>
+      <h3><a href="work/#case001-rider-lung-ct-slice-thickness-segmentation-agreement">RIDER-LUNG-CT Case001</a></h3>
+      <p>A public single-case learning record of native slice-thickness volume variation, pairwise segmentation agreement, visual quality control, provenance, and limitations.</p>
     </article>
     <article class="work-entry">
-      <div class="work-meta"><span>Technical learning</span><span>17 records</span></div>
+      <div class="work-meta"><span>Technical learning</span><span>22 records</span></div>
       <h3><a href="learning/">Medical image analysis learning record</a></h3>
       <p>Progressive notes from 3D Slicer foundations through segmentation quality, acquisition, registration, geometry, resampling, and scientific validation.</p>
     </article>

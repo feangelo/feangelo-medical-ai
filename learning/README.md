@@ -31,6 +31,7 @@ Content should be committed only after it has been checked for consistency with 
 - [Lesson 19 — RIDER-LUNG-CT: DICOM SEG Source Verification and Quality Control](3d-slicer/lesson-19-rider-lung-ct-dicom-seg-source-verification-and-quality-control.md)
 - [Lesson 20 — RIDER-LUNG-CT: First Experimental Lesion Segmentation](3d-slicer/lesson-20-rider-lung-ct-first-experimental-lesion-segmentation.md)
 - [Lesson 21 — RIDER-LUNG-CT: Native Slice-Thickness Volume Experiment](3d-slicer/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md)
+- [Lesson 22 — Pairwise Segmentation Agreement: Dice, Hausdorff Metrics, Visual QC, and Volume Variation](3d-slicer/lesson-22-pairwise-segmentation-agreement-dice-hausdorff-and-visual-qc.md)
 - [Lesson template](3d-slicer/TEMPLATE.md)
 
 Create a future lesson with a non-destructive preview first:

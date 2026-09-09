@@ -1,0 +1,57 @@
+schema_version: "1.0"
+
+case:
+  id: "Case001"
+  slug: "Case001_CT_Lung_Slice_Thickness"
+  title: "RIDER-LUNG-CT native slice-thickness segmentation agreement"
+  status: "In Progress"
+  objective: "Explore single-case lesion-volume variation and pairwise segmentation agreement across native STANDARD CT reconstruction thicknesses."
+
+data:
+  classification: "open-dataset"
+  source_name: "RIDER-LUNG-CT, The Cancer Imaging Archive"
+  source_url: "https://doi.org/10.7937/k9/tcia.2015.u1x8a5nr"
+  source_version: "Version 3"
+  accessed_on: "2026-08-28"
+  license: "CC BY 4.0 image data; source-specific terms remain applicable"
+  redistribution_permitted: true
+  checksum: ""
+  contains_private_clinical_data: false
+  contains_identifiers: false
+
+acquisition:
+  modality: "CT"
+  anatomy: "Lung / pulmonary lesion"
+  equipment: "GE MEDICAL SYSTEMS LightSpeed16"
+  protocol: "Native 1.25, 2.5, and 5 mm reconstructions with STANDARD kernel"
+
+privacy_review:
+  completed: true
+  reviewed_on: "2026-09-08"
+  reviewer: "FAMAI Lab repository review"
+  notes: "Only a public TCIA research identifier, public study metadata, aggregate measurements, and methodological documentation are included."
+
+workflow:
+  tools:
+    - "3D Slicer 5.10.0"
+    - "Grow from Seeds"
+    - "Segment Statistics"
+    - "Segment Comparison"
+  segmented_structures:
+    - "One pulmonary lesion"
+  configuration_files: []
+  quality_control: "Slice-by-slice multi-planar review plus pairwise coronal visibility toggling; no established ground truth."
+
+outputs:
+  screenshots: []
+  models: []
+  statistics:
+    - "Documented Segment Statistics volumes and voxel counts"
+    - "Documented Dice, Average Distance, HD95, and maximum Hausdorff distance"
+  radiomics: []
+
+limitations:
+  - "Single subject and single lesion."
+  - "Single primary observer with observer-dependent seed placement."
+  - "No established ground truth or causal inference."
+  - "No cohort-level statistical inference or general claim of superior slice thickness."

@@ -1,6 +1,21 @@
 # Work
 
-<p class="page-intro">Public work is added only when its source, method, limitations, and status can be documented. The current portfolio demonstrates repository engineering and scientific learning infrastructure; no medical imaging case study has been published yet.</p>
+<p class="page-intro">Public work is added only when its source, method, limitations, and status can be documented. The portfolio now includes one in-progress medical imaging learning case alongside its repository engineering and scientific documentation infrastructure.</p>
+
+## Case001 — RIDER-LUNG-CT slice-thickness segmentation agreement
+
+**Type:** Quantitative imaging learning case · **Status:** In Progress
+
+This single-case pilot compares investigator-generated Grow from Seeds masks across native 1.25,
+2.5, and 5 mm STANDARD reconstructions. It documents lesion-volume variation, pairwise Dice,
+Average Distance, HD95, maximum Hausdorff distance, visual quality control, provenance, and
+limitations without publishing medical-image binaries.
+
+The measured relationship was non-monotonic, and the closest pair in this case cannot establish
+a generally superior reconstruction thickness. The work is exploratory, not clinical validation
+or population evidence.
+
+[View Case001 on GitHub](https://github.com/feangelo/feangelo-medical-ai/tree/main/cases/Case001_CT_Lung_Slice_Thickness){ .portfolio-button .portfolio-button--small target="_blank" rel="noopener" }
 
 ## Reproducible case standard
 
@@ -18,7 +33,7 @@ The standard currently provides:
 
 [Read the case standard](case-standard.md){ .portfolio-button .portfolio-button--small }
 
-**Limitations:** The structure has been designed and documented, but no public case has yet completed the full workflow.
+**Limitations:** The standard supports the current learning case, but case-specific validation and broader reproducibility evidence remain incomplete.
 
 ## Learning documentation automation
 
@@ -40,7 +55,7 @@ This infrastructure supports traceability and maintenance. It does not validate 
 
 [View the repository](https://github.com/feangelo/feangelo-medical-ai){ .portfolio-button .portfolio-button--small target="_blank" rel="noopener" }
 
-## Future case records
+## Case-record standard
 
 When publishable work becomes available, each case entry will report:
 
@@ -54,4 +69,4 @@ When publishable work becomes available, each case entry will report:
 | Limitations | Data, method, scope, and generalization boundaries |
 | Reproducibility | Configuration, code, versions, and repeatable instructions |
 
-No placeholder project is presented as completed work.
+No placeholder or in-progress case is presented as validated work.

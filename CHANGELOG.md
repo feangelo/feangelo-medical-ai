@@ -34,6 +34,9 @@ All notable changes to this project will be documented here. The format follows 
 - Lesson 19 documentation for RIDER-LUNG-CT DICOM SEG source-reference verification, metadata and geometry auditing, semantic-label review, and unresolved visual QC.
 - Lesson 20 documentation for the first RIDER-LUNG-CT pilot lesion segmentation on the 1.25 mm STANDARD reconstruction, including Threshold and Islands exploration, iterative Grow from Seeds, multi-planar visual QC, and local artifact naming.
 - Lesson 21 documentation for the complete single-case RIDER-LUNG-CT native slice-thickness pilot across 1.25, 2.5, and 5 mm STANDARD reconstructions, segmentation-provenance correction, harmonized Grow from Seeds workflow, and quantitative lesion-volume comparison.
+- Lesson 22 documentation for pairwise Dice, Average Distance, HD95, maximum Hausdorff distance, visual QC, and volume-variation interpretation in the RIDER-LUNG-CT pilot.
+- Case001 public learning-case documentation for the RIDER-LUNG-CT native slice-thickness segmentation-agreement experiment, including governed metadata, methods, derived measurements, QC observations, and limitations without medical-image binaries.
+- Portfolio Home, Work, Cases, and Roadmap updates reflecting Case001 as in-progress public learning documentation without implying scientific or clinical validation.
 
 ### Fixed
 

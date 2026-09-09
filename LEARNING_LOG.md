@@ -509,3 +509,30 @@ This log records progress without treating study activity as proof of validated 
 **Next steps**
 
 - Verify mask geometry and alignment before calculating Dice, then compare overlap together with volume and visual QC; introduce ASD and HD95 only after the spatial-comparison workflow is established.
+
+### 2026-09-08 — Pairwise segmentation agreement and first published case
+
+**What I learned**
+
+- Used 3D Slicer Segment Comparison to measure Dice, Average Distance, HD95, and maximum Hausdorff distance for all three pairs of harmonized GFS masks.
+- Interpreted overlap and surface-distance metrics together with coronal visual QC and Segment Statistics volume variation.
+- Distinguished the pair-specific volumes displayed by Segment Comparison from the primary Segment Statistics measurements rather than mixing computational sources.
+- Observed that 1.25 versus 5 mm had the closest spatial metrics in this case without inferring general superiority of 5 mm.
+- Distinguished technical measurement variation across reconstructions from longitudinal biological growth.
+- Published Case001 with governed metadata, derived results, provenance, QC notes, and explicit single-case limitations.
+
+**Difficulties**
+
+- Interpreting a higher Dice without treating it as proof that either segmentation or reconstruction was anatomically superior.
+- Relating maximum Hausdorff distance, HD95, and Average Distance to localized contour differences seen during visual QC.
+- Preserving the different computational provenance of Segment Statistics and Segment Comparison volume values.
+
+**Evidence or practice**
+
+- [Lesson 22 — Pairwise Segmentation Agreement](learning/3d-slicer/lesson-22-pairwise-segmentation-agreement-dice-hausdorff-and-visual-qc.md)
+- [Case001 — RIDER-LUNG-CT Native Slice-Thickness Segmentation Agreement](cases/Case001_CT_Lung_Slice_Thickness/README.md)
+- Pairwise Dice values were 0.864277, 0.882508, and 0.867326; the corresponding Average Distance, HD95, and maximum Hausdorff results remain documented with their exact pair assignments.
+
+**Next steps**
+
+- Define the cohort design, descriptive summaries, paired analysis strategy, lesion-size stratification, and observer-variability plan before expanding beyond this single case.

@@ -16,7 +16,7 @@ This repository does not contain clinical claims, diagnostic software, or privat
 
 ## Current status
 
-The repository foundation is **In Progress**. Case studies, pipelines, validation results, publications, and deployed applications remain planned until evidence is available. See the [roadmap](ROADMAP.md) for the authoritative status.
+The repository foundation and first quantitative-imaging learning case are **In Progress**. Broader pipelines, scientific validation, publications, and deployed applications remain planned until evidence is available. See the [roadmap](ROADMAP.md) for the authoritative status.
 
 ## Learning roadmap
 
@@ -78,7 +78,11 @@ Installation is optional during the foundation phase. The commands describe the 
 
 ## Cases
 
-No portfolio case has been published yet. `cases/Case_Template/` defines the governance and documentation requirements for future work.
+| Case | Topic | Status |
+|---|---|---|
+| [Case001](cases/Case001_CT_Lung_Slice_Thickness/README.md) | RIDER-LUNG-CT native slice-thickness lesion-volume and pairwise segmentation-agreement pilot | In Progress; public learning documentation, not validated clinical evidence |
+
+`cases/Case_Template/` defines the governance and documentation requirements for future work.
 
 ## Learning Journey
 
@@ -109,6 +113,7 @@ The learning journey records concepts, questions, limitations, and next steps wi
 | [Lesson 19](learning/3d-slicer/lesson-19-rider-lung-ct-dicom-seg-source-verification-and-quality-control.md) | RIDER-LUNG-CT: DICOM SEG Source Verification and Quality Control | Learning record |
 | [Lesson 20](learning/3d-slicer/lesson-20-rider-lung-ct-first-experimental-lesion-segmentation.md) | RIDER-LUNG-CT: First Experimental Lesion Segmentation | Learning record |
 | [Lesson 21](learning/3d-slicer/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md) | RIDER-LUNG-CT: Native Slice-Thickness Volume Experiment | Learning record |
+| [Lesson 22](learning/3d-slicer/lesson-22-pairwise-segmentation-agreement-dice-hausdorff-and-visual-qc.md) | Pairwise Segmentation Agreement: Dice, Hausdorff Metrics, Visual QC, and Volume Variation | Learning record |
 
 Future lesson files can be prepared safely from the [lesson template](learning/3d-slicer/TEMPLATE.md):
 

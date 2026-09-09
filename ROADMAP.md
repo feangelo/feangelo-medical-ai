@@ -7,16 +7,16 @@
 - **Validated:** acceptance criteria and supporting evidence are documented.
 - **Published:** validated work has passed a publication and privacy review.
 
-Only the repository foundation is currently in progress.
+The repository foundation and first quantitative-imaging learning case are in progress. Public documentation status does not imply scientific or clinical validation.
 
 | Area | Status | Evidence required for progression |
 |---|---|---|
 | Repository foundation and governance | In Progress | Phase report, structural validation, and owner review |
 | Documentation website | Planned | Local build, link review, and approved publication workflow |
-| Manual segmentation case study | Planned | Public/synthetic dataset, method, QC, and documented results |
-| Semi-automatic segmentation | Planned | Reproducible workflow and comparison with defined reference |
+| Manual segmentation case study | In Progress | Public/synthetic dataset, method, QC, and documented results |
+| Semi-automatic segmentation | In Progress | Reproducible workflow and comparison with defined reference |
 | Automatic segmentation | Planned | Versioned pipeline, evaluation protocol, and limitations |
-| Quantitative measurements | Planned | Units, methods, verification, and uncertainty documentation |
+| Quantitative measurements | In Progress | Units, methods, verification, and uncertainty documentation |
 | 3D mesh and STL workflow | Planned | Reproducible exports, scale checks, and mesh QC |
 | Radiomics workflow | Planned | IBSI-aware settings, provenance, stability checks, and results |
 | Python package and CLI | Planned | Tests, documentation, and versioned release criteria |
@@ -36,4 +36,3 @@ Only the repository foundation is currently in progress.
 4. First public or synthetic case
 5. Quantitative imaging and radiomics foundations
 6. Medical AI and advanced 3D workflows
-
