@@ -536,3 +536,23 @@ This log records progress without treating study activity as proof of validated 
 **Next steps**
 
 - Define the cohort design, descriptive summaries, paired analysis strategy, lesion-size stratification, and observer-variability plan before expanding beyond this single case.
+
+### 2026-09-17 — Lesson 22 conceptual interpretation continuation
+
+**What I learned**
+
+- Worked through hypothetical voxel intersections to understand why equal volumes can disagree spatially and why full containment of a smaller mask need not produce Dice 1.
+- Distinguished overlap from surface-distance information and corrected the interpretation of HD95: a high percentile is not necessarily one distant outlier.
+- Used the reasoning sequence metric → observation → hypothesis → visual QC → limited interpretation; metrics alone cannot explain a discrepancy's cause.
+- Rejected a monotonic slice-thickness conclusion from the single-case pilot and considered lesion size when interpreting an absolute boundary discrepancy.
+- Ended at the simplified 2 mm versus 4 mm (50%) and 2 mm versus 40 mm (5%) dimensional comparison; these percentages are not volume or Dice errors.
+
+**Evidence or practice**
+
+- [Lesson 22 — Pairwise Segmentation Agreement](learning/3d-slicer/lesson-22-pairwise-segmentation-agreement-dice-hausdorff-and-visual-qc.md), conceptual continuation only.
+- No new RIDER Dice, Hausdorff, or HD95 computation; no new mask QC, patient, statistical analysis, or AI evaluation. Hypothetical values remain outside experimental result tables.
+- Conceptual interpretation is at an introductory understanding stage, not independent practical mastery.
+
+**Next steps**
+
+- Independently verify actual RIDER mask geometry and alignment, then continue pairwise spatial comparison and interpret the recorded metrics with visual QC.

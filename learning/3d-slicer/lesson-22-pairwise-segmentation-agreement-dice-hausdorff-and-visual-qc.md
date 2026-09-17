@@ -5,6 +5,8 @@
 **Status:** Learning record
 **Scope:** Pairwise spatial comparison of three investigator-generated Grow from Seeds segmentations from one public RIDER-LUNG-CT case; no established ground truth, cohort analysis, statistical inference, radiomics analysis, clinical validation, or claim of superior reconstruction thickness
 
+**Continuation:** 2026-09-17 — conceptual interpretation only; no new RIDER mask measurements or visual QC were performed in this session. The experimental tables below remain the previously documented 2026-09-08 results.
+
 ## Objectives
 
 - Compare the harmonized 1.25, 2.5, and 5 mm STANDARD segmentations pairwise.
@@ -185,10 +187,70 @@ The public case record contains metadata, derived numerical tables, visual-QC no
 and limitations. It does not contain raw DICOM, NRRD, MRML scenes, segmentation files, or
 screenshots.
 
+### 7. Conceptual interpretation continuation (2026-09-17)
+
+This discussion revisited the meaning of the existing measurements; it did **not** repeat Segment
+Comparison, calculate new RIDER Dice/HD95 values, or perform new visual QC. The examples in this
+subsection are hypothetical teaching examples, not experimental RIDER-LUNG-CT results.
+
+**From volume to overlap.** Two masks may each contain 100 voxels yet occupy different locations.
+Equal volume is therefore not spatial agreement. Dice begins with their intersection: if two
+100-voxel masks share 80 voxels, `2 × 80 / (100 + 100) = 0.80`. If they contain exactly the same
+voxels, Dice is 1. A 60-voxel mask fully contained in a 100-voxel mask instead gives
+`2 × 60 / (100 + 60) = 0.75`: containment of one mask is not perfect agreement between both.
+Dice 0.80 does not mean “80% of the lesion is correct”; correctness requires an appropriately
+defined reference standard and validation design.
+
+**From overlap to surface distance.** A small, distant component or localized contour extension
+may leave most voxels overlapping and Dice high while producing a large maximum Hausdorff
+distance. For example, a hypothetical Dice of 0.98 could coexist with an approximately 30 mm
+extreme surface discrepancy. Maximum Hausdorff distance is sensitive to such extremes. HD95
+summarizes a high percentile of surface distances and is less dominated by a single extreme
+point. In another hypothetical comparison, two masks or models could both have Dice 0.94 while
+their HD95 values are 2 and 12 mm. An HD95 of 12 mm does **not** itself identify one isolated
+outlier 12 mm away; it is a percentile, not the maximum point. These examples do not establish
+clinical correctness or model performance.
+
+**Metric → observation → hypothesis → visual QC → qualified interpretation.** Dice describes
+global overlap; Hausdorff-type metrics add surface-distance information; visual QC helps locate
+and investigate disagreement. No metric alone identifies its cause. Segmentation behavior,
+image characteristics, partial volume, reconstruction, preprocessing, geometry, artifacts,
+manual editing, and lesion anatomy are possible contributors, not causes demonstrated here.
+Likewise, a smaller mask might represent biological change in a different longitudinal design;
+mask difference is not automatically segmentation error. That treatment example is not part of
+this same-study reconstruction pilot.
+
+A separate **hypothetical teaching example — not an experimental result** compared 1.25 vs
+2.5 mm (`Dice 0.82`, `HD95 6 mm`) with 1.25 vs 5 mm (`Dice 0.90`, `HD95 3 mm`). The latter pair
+would have higher overlap and lower high-percentile surface distance *under those assumed
+values*, prompting boundary review in 3D Slicer rather than an immediate causal conclusion.
+A described contour extending outward at 2.5 mm was also a teaching scenario, not a new QC
+observation. The actual RIDER results remain only in the experimental tables above.
+
+**Limits of interpretation.** Neither the existing non-monotonic single-case pattern nor the
+hypothetical comparison proves that increasing slice thickness progressively worsens agreement;
+neither proves that thickness has no effect. This pilot is exploratory and useful for pipeline
+development and hypothesis generation, not generalization. Different segmentation approaches,
+image/reconstruction characteristics, contour definitions, and lesion properties may contribute
+to variability, but their individual effects were not isolated.
+
+The final concept studied was lesion-size-dependent *relative* importance of an absolute spatial
+discrepancy. With a hypothetical 2 mm boundary difference, `2 / 4 × 100 = 50%` for a 4 mm
+structure, whereas `2 / 40 × 100 = 5%` for a 40 mm structure. These are simplified dimensional
+comparisons, **not** volume errors or Dice reductions: three-dimensional geometry and the area
+of affected boundary matter. This connects to the magnitude-dependent measurement reasoning in
+[Lesson 14](lesson-14-magnitude-dependent-agreement-proportional-bias-and-heteroscedasticity.md).
+No lesion-size analysis was performed here. The concepts prepare future Medical AI validation
+reasoning, but no AI model was evaluated.
+
 ### Lesson 22 checkpoint
 
-**Completed:** three pairwise Segment Comparison measurements, volume-variation context, coronal
-visual QC, integrated single-case interpretation, and a governed public case record.
+**Completed on 2026-09-08:** three pairwise Segment Comparison measurements, volume-variation
+context, coronal visual QC, integrated single-case interpretation, and a governed public case record.
+
+**Studied on 2026-09-17:** conceptual Dice examples, the complementary roles and limits of
+surface-distance metrics and visual QC, metric-to-hypothesis reasoning, single-case limits, and
+the relative importance of spatial discrepancy by lesion size. No new practical analysis was done.
 
 **Observed:** 1.25 versus 5 mm was the closest measured pair in this case; 2.5 mm GFS had the
 largest volume; the volume relationship was non-monotonic; contour differences were most visible
@@ -198,7 +260,9 @@ peripherally and near superior/inferior extents.
 behavior, seed placement, boundary ambiguity, and lesion geometry remains unresolved.
 
 **Not completed:** cohort analysis, repeatability, interobserver analysis, statistical inference,
-lesion-size stratification, comparison with an established ground truth, or radiomics.
+lesion-size stratification, comparison with an established ground truth, or radiomics. Independent
+critical validation and professional mastery of Dice, Hausdorff distance, or HD95 are not claimed;
+conceptual interpretation is at an introductory understanding stage.
 
 ## Quality Checklist
 
@@ -218,6 +282,8 @@ lesion-size stratification, comparison with an established ground truth, or radi
 - [x] Technical measurement differences distinguished from longitudinal growth.
 - [x] Limitations and hypotheses documented without causal claims.
 - [x] Governed Case 1 documentation created without medical-image binaries.
+- [x] Conceptual continuation distinguishes hypothetical examples from earlier measured results.
+- [x] No new RIDER metric computation or QC claimed for the 2026-09-17 session.
 - [ ] Validate mask geometry and alignment independently of successful module execution.
 - [ ] Compare the dataset-provided 2.5 mm reference segmentation spatially with the 2.5 mm GFS mask.
 - [ ] Perform intraobserver repeatability or interobserver reproducibility analysis.
@@ -240,10 +306,19 @@ lesion-size stratification, comparison with an established ground truth, or radi
 12. Non-monotonic findings should not be forced into a simple thickness-response narrative.
 13. Dataset-provided and investigator-generated segmentations must not be mixed silently.
 14. Detecting and documenting uncertainty is part of quantitative-imaging quality control.
+15. Equal volume does not imply equal spatial overlap; Dice depends on the intersection of masks.
+16. Complete containment of a smaller mask does not imply Dice 1 or establish correctness.
+17. A high Dice can coexist with localized surface disagreement; HD95 is a percentile, not a
+    label for one extreme outlier.
+18. Metrics quantify disagreement but do not identify its cause; a hypothesis needs visual QC
+    and an explicitly limited interpretation.
+19. The same absolute boundary difference can have different relative importance for different
+    lesion sizes; a dimensional percentage is not a volume or Dice error.
 
 ## Future Learning Directions
 
-- Begin Lesson 23 with the transition from one case to multiple subjects.
+- First verify geometry and alignment of the actual RIDER masks independently, then continue
+  their pairwise spatial comparison and review the recorded metrics against those checks.
 - Define a cohort protocol before inspecting cohort-level outcomes.
 - Study descriptive statistics, including mean, median, standard deviation, and distributions of percentage volume changes.
 - Preserve paired comparisons because reconstruction conditions belong to the same subjects.

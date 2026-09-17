@@ -6,6 +6,7 @@ All notable changes to this project will be documented here. The format follows 
 
 ### Added
 
+- Extended Lesson 22 with a dated conceptual continuation on Dice, surface-distance interpretation, visual QC reasoning, single-case limits, and lesion-size-dependent relative error, explicitly separating teaching examples from earlier RIDER measurements.
 - Technical SEO metadata, structured data, crawlable canonical Lesson pages, and robots discovery.
 - Initial repository architecture and governance documents.
 - Privacy-conscious case template and data classification model.
