@@ -2,6 +2,8 @@
 
 **Felipe Dias Angelo · 2026 · Postgraduate thesis (narrative literature review)**
 
+[Download full thesis (PDF · Portuguese)](TCC_Felipe_Angelo_PT.pdf){ .md-button .md-button--primary }
+
 ## English abstract
 
 Automatic segmentation of CT and MRI images enables delineation of structures and quantitative measurements. This narrative review selected 15 priority references from 30 candidates, mainly from 2020 to September 2026, including the original 2015 U-Net paper. Six sources were available in full text and nine were examined through metadata and abstracts. Geometric metrics alone do not capture all clinically relevant errors. External validation, acquisition conditions, reference annotations, observer variability and professional review affect applicability.
