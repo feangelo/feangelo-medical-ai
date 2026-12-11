@@ -66,6 +66,8 @@ nav:
           - Lesson 21 — RIDER-LUNG-CT Slice-Thickness Volume Experiment: lessons/lesson-21-rider-lung-ct-native-slice-thickness-volume-experiment.md
           - Lesson 22 — Pairwise Segmentation Agreement: lessons/lesson-22-pairwise-segmentation-agreement-dice-hausdorff-and-visual-qc.md
   - Research Notes: research-notes.md
+  - Publications:
+      - Postgraduate Thesis: research-thesis.md
   - About: about.md
   - Documentation:
       - Vision: vision.md
